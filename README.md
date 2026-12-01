@@ -46,6 +46,7 @@ Code: [`collection_analysis.py`](collection_analysis.py)
 | 90+ DPD (NPA) | 7 | 2.3% | 7.6 |
 
 ```mermaid
+%%{init: {"theme": "base", "themeVariables": {"pie1": "#16a34a", "pie2": "#f59e0b", "pie3": "#ea580c", "pie4": "#dc2626", "pieStrokeColor": "#ffffff", "pieSectionTextColor": "#ffffff"}}}%%
 pie title Loans by DPD bucket
     "Current" : 243
     "1-30 DPD" : 31
@@ -66,6 +67,7 @@ Only 26 loans (8.7%) are past 30 days, but they hold ₹19.3 lakh of the ₹26.4
 | Hoshangabad | 50 | 84.3% | 16.0% | 0.0% |
 
 ```mermaid
+%%{init: {"themeVariables": {"xyChart": {"plotColorPalette": "#2563eb"}}}}%%
 xychart-beta
     title "Collection efficiency by branch (%)"
     x-axis [Sagar, Betul, Bhopal, Chhindwara, Hoshangabad]
