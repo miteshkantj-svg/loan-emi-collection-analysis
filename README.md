@@ -4,7 +4,7 @@ An analysis of 300 commercial vehicle loans (trucks, pickups, tractors, cars) ac
 
 **Tools:** Python · pandas · DPD bucketing · Branch scorecards · Risk segmentation
 
-> This project reflects the kind of work I did as a Business Analyst at a vehicle finance company. The dataset is a sample dataset I created; it contains no real borrower data.
+> Practice project. The dataset is a sample dataset I created to practise collections analysis; it contains no real borrower data.
 
 ---
 
